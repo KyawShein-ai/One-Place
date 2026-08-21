@@ -1,0 +1,5 @@
+# Place GoogleService-Info.plist here for iOS release builds (gitignored).
+# Generate via Firebase Console or FlutterFire CLI; inject in CI — never commit real values.
+#
+# Until this file is present, iOS Firebase/FCM initialization may fail and is
+# caught in main.dart (push deferred). Android uses google-services.json instead.

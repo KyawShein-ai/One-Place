@@ -1,0 +1,83 @@
+# One Place — root ignore rules for GitHub readiness
+# Keep .env.example trackable. Never commit live credentials.
+
+# Environment files (allow *.example templates)
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Secrets and Firebase / Google client configs
+# Ignore secret payloads under secrets/, but keep README trackable
+**/secrets/*
+!**/secrets/README.md
+**/firebase-adminsdk*.json
+**/*-firebase-adminsdk-*.json
+**/serviceAccount*.json
+**/google-services.json
+**/GoogleService-Info.plist
+**/*.pem
+**/*.p12
+**/credentials.json
+
+# Node / build / coverage
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+coverage/
+**/coverage/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Flutter / Dart
+**/.dart_tool/
+**/build/
+**/.packages
+**/.pub-cache/
+**/.pub/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+
+# Android local / signing / artifacts
+**/local.properties
+**/key.properties
+**/*.jks
+**/*.keystore
+**/*.apk
+**/*.aab
+**/.gradle/
+**/.cxx/
+
+# iOS / Xcode / CocoaPods
+**/ios/Pods/
+**/ios/.symlinks/
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Flutter.podspec
+**/ios/Flutter/App.framework
+**/ios/Flutter/ephemeral/
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/flutter_export_environment.sh
+**/ios/Flutter/Flutter.export_environment.sh
+**/DerivedData/
+**/*.xcuserstate
+**/xcuserdata/
+**/*.xccheckout
+**/*.moved-aside
+**/*.hmap
+**/*.ipa
+
+# IDE / OS
+.idea/
+**/.idea/
+*.iml
+.vscode/*
+!**/.vscode/extensions.json
+.DS_Store
+Thumbs.db
+Desktop.ini

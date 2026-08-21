@@ -1,0 +1,18 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+coverage/
+uploads/
+src/uploads/
+uploads-test-*/
+tessdata/*.traineddata
+tessdata/*.traineddata.gz
+# Keep secrets/README.md trackable; ignore credential payloads
+secrets/*
+!secrets/README.md
+**/firebase-adminsdk*.json
+*.log
+scripts/test_access_token*.txt
+.DS_Store

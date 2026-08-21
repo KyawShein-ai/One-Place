@@ -1,0 +1,15 @@
+# Android release signing (gitignored as key.properties).
+# Copy to android/key.properties and fill locally or via CI secrets.
+# NEVER commit key.properties, *.jks, or *.keystore.
+#
+# storePassword=...
+# keyPassword=...
+# keyAlias=upload
+# storeFile=../keystore/one-place-upload.jks
+#
+# Generate a keystore (example — run locally, do not commit the output):
+#   keytool -genkey -v -keystore one-place-upload.jks -keyalg RSA -keysize 2048 -validity 10000 -alias upload
+storePassword=
+keyPassword=
+keyAlias=upload
+storeFile=../keystore/one-place-upload.jks

@@ -1,0 +1,190 @@
+{
+  "lanHost": "192.168.111.105",
+  "origin": "http://192.168.111.105:5000",
+  "steps": {
+    "health": {
+      "status": "PASS",
+      "uptime": 1065.5890367
+    },
+    "auth": {
+      "status": "PASS",
+      "buyerRole": "buyer",
+      "sellerRole": "seller",
+      "sellerType": "personal",
+      "sellerStatus": "verified",
+      "adminRole": "admin"
+    },
+    "catalog": {
+      "status": "PASS",
+      "plans": [
+        {
+          "code": "market_monthly",
+          "price": 10000
+        },
+        {
+          "code": "market_yearly",
+          "price": 100000
+        }
+      ],
+      "flash": [
+        {
+          "code": "flash_6h",
+          "price": 3000,
+          "hours": 6
+        },
+        {
+          "code": "flash_24h",
+          "price": 8000,
+          "hours": 24
+        },
+        {
+          "code": "flash_72h",
+          "price": 18000,
+          "hours": 72
+        }
+      ]
+    },
+    "admin_forbidden_non_admin": {
+      "status": "PASS",
+      "buyer": 403,
+      "seller": 403
+    },
+    "personal_seller_before": {
+      "nrcStatus": "verified",
+      "sellerVStatus": "verified",
+      "role": "seller"
+    },
+    "personal_seller_verified": {
+      "status": "PASS",
+      "nrc": "verified",
+      "seller": "verified"
+    },
+    "document_security": {
+      "status": "PASS",
+      "publicStatic": 404,
+      "unauth": 401,
+      "owner": 200,
+      "buyer": 404,
+      "admin": 200,
+      "traversal": 404,
+      "publicError": "NOT_FOUND"
+    },
+    "business_onboarding": {
+      "status": "PASS",
+      "verificationStatus": "submitted",
+      "verifiedBadgeActive": false,
+      "hasGps": true,
+      "nrcPathPrivate": true
+    },
+    "admin_dashboard_apis": {
+      "status": "PASS",
+      "pages": [
+        "/admin/users",
+        "/admin/sellers",
+        "/admin/products",
+        "/admin/payments",
+        "/admin/subscriptions",
+        "/admin/flash-drops",
+        "/admin/reports",
+        "/admin/revenue",
+        "/business/admin/verifications?status=submitted"
+      ],
+      "nrcStatus": "verified"
+    },
+    "subscription_payment": {
+      "status": "PASS",
+      "revenueBefore": 0,
+      "revenueAfterFail": 0,
+      "revenueAfterSuccess": 10000,
+      "delta": 10000,
+      "retryStatus": "succeeded",
+      "subscriptionStatus": "active",
+      "badgeAfterPayment": false,
+      "txn": {
+        "paymentId": "6a7d575ae0eb3eb4f1f2a234",
+        "transactionId": "TXN_MSR32I92_9B5E19886A0F",
+        "source": "subscription",
+        "amount": 10000,
+        "status": "recognized"
+      }
+    },
+    "admin_verification_badge": {
+      "status": "PASS",
+      "reviewStatus": "approved",
+      "badge": true,
+      "sellerType": "business"
+    },
+    "idor": {
+      "status": "PASS",
+      "buyerOtherSubscription": 404,
+      "buyerFakeFlash": 403
+    },
+    "flash_drop": {
+      "status": "active",
+      "package": "flash_6h",
+      "price": 3000,
+      "durationHours": 6,
+      "durationOk": true,
+      "revenueBefore": 10000,
+      "revenueAfterFail": 10000,
+      "revenueAfterSuccess": 13000
+    },
+    "chat": {
+      "status": "PASS",
+      "convId": "6a7d576de0eb3eb4f1f2a23c",
+      "text": 201,
+      "image": 201,
+      "media": 201,
+      "sellerReply": 201,
+      "unauthorizedAdmin": 404,
+      "historyCount": 4,
+      "sellerName": "kyaw"
+    },
+    "socketio": {
+      "status": "PASS",
+      "ack": {
+        "ok": true
+      }
+    },
+    "orders": {
+      "status": "PASS",
+      "deliveredOrder": "6a7d5778e0eb3eb4f1f2a247",
+      "deliveredCancelStatus": 409,
+      "deliveredHistoryCount": 1,
+      "cancelledStatus": "cancelled",
+      "cartAdd": 200
+    },
+    "mobile_payment": {
+      "status": "PASS",
+      "declined": "failed",
+      "success": 409
+    },
+    "final_revenue": {
+      "status": "PASS",
+      "totalRevenue": 13000,
+      "subscriptionRevenue": 10000,
+      "flashDropRevenue": 3000,
+      "monthlyRevenue": 13000,
+      "yearlyRevenue": 13000,
+      "successfulPayments": 16,
+      "failedPayments": 8,
+      "cancelledPayments": 0,
+      "activeSubscriptions": 1,
+      "expiredSubscriptions": 0,
+      "cancelledSubscriptions": 0,
+      "subscriptionsByPlan": {
+        "market_monthly": 1
+      },
+      "flashDropCount": {
+        "active": 1
+      },
+      "activeFlashDrops": 1,
+      "expiredFlashDrops": 0,
+      "cancelledFlashDrops": 0,
+      "currency": "MMK",
+      "generatedAt": "2026-08-13T05:34:58.893Z"
+    }
+  },
+  "failures": [],
+  "result": "PASS"
+}

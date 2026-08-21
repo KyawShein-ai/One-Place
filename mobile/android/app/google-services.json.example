@@ -1,0 +1,8 @@
+# CI may write google-services.json here from a secret.
+# This file is gitignored — never commit real Firebase client config.
+#
+# Required keys (shape only — replace with your Firebase Android app values via CI):
+# {
+#   "project_info": { "project_id": "YOUR_PROJECT_ID" },
+#   "client": [ { "client_info": { "mobilesdk_app_id": "1:...:android:..." } } ]
+# }
